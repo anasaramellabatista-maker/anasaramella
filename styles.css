@@ -1,0 +1,11 @@
+
+header {
+    border-bottom: solid 2px rgb(4, 0, 241);
+    padding: 20px;
+    font-size: 32px;
+}
+body{
+    color: white;
+    background: rgb (20, 08, 04) rgb(152, 9, 247);
+    margin: 0px;
+}
